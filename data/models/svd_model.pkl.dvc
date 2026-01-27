@@ -1,5 +1,5 @@
 outs:
-- md5: fa98dacb09b7e5aed29e8edd1bc3f0f3
-  size: 987336
+- md5: 7254d3e9fbd5b973631aef02c7b7d8a4
+  size: 13506704
   hash: md5
   path: svd_model.pkl
