@@ -1,5 +1,5 @@
 outs:
-- md5: e0f61ff203e95124b54a6817bffd0c64
-  size: 111
+- md5: b45790226e68fdb8f3680a33d2055b39
+  size: 110
   hash: md5
   path: current_metrics.json
